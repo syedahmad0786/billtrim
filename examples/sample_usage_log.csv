@@ -1,0 +1,24 @@
+prompt,model,out_tokens,count
+What is your refund policy?,gpt-4o,180,14
+How do I reset my password?,gpt-4o,180,11
+Do you offer an annual discount?,gpt-4o,180,8
+How do I cancel my subscription?,gpt-4o,180,9
+Where can I download my invoices?,gpt-4o,180,7
+Do you have an API?,gpt-4o,180,6
+"Classify this ticket as billing, technical or sales: 'card was charged twice'",gpt-4o,120,3
+Extract all email addresses from: contact bob@x.com and sue@y.io today,gpt-4o,120,2
+Summarize this paragraph in one sentence: our Q2 revenue grew on upsells.,gpt-4o,120,3
+Fix grammar: the team have finish the report yesterday,gpt-4o,120,4
+Translate 'thank you for your purchase' into French,gpt-4o,120,2
+Label sentiment of: 'honestly the onboarding was painless',gpt-4o,120,2
+"List the product names in: we bought Fathom, Loom and Notion",gpt-4o,120,4
+"Reformat this date to ISO: July 3rd, 2026",gpt-4o,120,2
+"Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Draft a follow-up email to a customer whose shipment of order #10023 for $312.99 arrived late on 2026-06-28.",gpt-4o,350,3
+"Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Write a product update note about our new analytics dashboard for enterprise accounts.",gpt-4o,350,2
+"Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Draft an apology for the outage on 2026-07-02 that lasted 41 minutes and affected EU users.",gpt-4o,350,2
+"Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Hi there, hope you are doing well. I would like you to please kindly help me with this. Basically I really just need a very simple answer. Thanks in advance. Thank you. Write onboarding tips for a new workspace admin at bigco.com.",gpt-4o,350,2
+"Architect a migration plan from our monolith to services, step by step, with trade-offs and rollout risks.",claude-sonnet,700,1
+"Debug this Traceback and refactor the module: ```python
+ValueError: bad state
+``` explain the root cause.",claude-sonnet,700,1
+Review this contract clause for compliance risk and reason through edge cases in depth.,claude-sonnet,700,1
